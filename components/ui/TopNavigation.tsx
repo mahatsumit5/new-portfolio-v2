@@ -7,7 +7,7 @@ const TopNavigation = () => {
   return (
     <FloatingDock
       items={links}
-      desktopClassName="w-[500px] justify-center z-50 sticky top-0 "
+      desktopClassName="w-[500px] justify-center z-50    "
     />
   );
 };

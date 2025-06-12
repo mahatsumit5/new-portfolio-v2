@@ -8,3 +8,9 @@ const skillSchema = new Schema({
 const Skill = models.Skill || model("Skill", skillSchema);
 
 export default Skill;
+export interface ISkills extends Document {
+  status: string;
+  image: string;
+  title: string;
+  _id: string;
+}

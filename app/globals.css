@@ -1,140 +1,202 @@
 @import "tailwindcss";
-@media (prefers-color-scheme: dark) {
-  @theme inline {
-    /* Dark background, deep violet */
-    --color-background: oklch(0.05 0.34 296); /* HSL: 253 71% 4.9% */
+@custom-variant dark (&:where(.dark, .dark *));
+:root {
+  --background: #9ea39e; /* oklch(0.9 0.005 0) */
+  --foreground: #030b22; /* oklch(0.1 0.1 282) */
+  --white: #ffffff; /* oklch(1 0 0) */
+  --card: #ffffff; /* oklch(1 0 0) */
+  --card-foreground: #222c5c; /* oklch(0.25 0.2 282) */
 
-    /* Very pale text, almost white */
-    --color-foreground: oklch(0.98 0.01 240); /* HSL: 210 40% 98% */
+  --popover: #ffffff; /* oklch(1 0 0) */
+  --popover-foreground: #222c5c; /* oklch(0.25 0.2 282) */
 
-    /* Dark navy card background */
-    --color-card: oklch(0.25 0.2 282); /* HSL: 222.2 84% 4.9% */
+  --primary: #944fee; /* oklch(0.5653 0.1771 142.52) */
+  --primary-foreground: #f9fcff; /* oklch(0.98 0.01 240) */
 
-    /* Very pale card text */
-    --color-card-foreground: oklch(0.98 0.01 240); /* HSL: 210 40% 98% */
+  --secondary: #160469; /* oklch(0.5653 0.2412 272.75) */
+  --secondary-foreground: #463f69; /* oklch(0.3 0.1 270) */
 
-    /* Dark navy popover background */
-    --color-popover: oklch(0.25 0.2 282); /* HSL: 222.2 84% 4.9% */
+  --muted: #f2f5f8; /* oklch(0.95 0.02 240) */
+  --muted-foreground: #798ca6; /* oklch(0.55 0.08 260) */
 
-    /* Very pale popover text */
-    --color-popover-foreground: oklch(0.98 0.01 240); /* HSL: 210 40% 98% */
+  --accent: #f2f5f8; /* oklch(0.95 0.02 240) */
+  --accent-foreground: #463f69; /* oklch(0.3 0.1 270) */
 
-    /* Bright violet primary */
-    --color-primary: oklch(0.67 0.32 295); /* HSL: 253 81% 52% */
+  --destructive: #bc5a4a; /* oklch(0.65 0.26 20) */
+  --destructive-foreground: #f9fcff; /* oklch(0.98 0.01 240) */
 
-    /* Dark muted purple text on primary */
-    --color-primary-foreground: oklch(
-      0.3 0.09 260
-    ); /* HSL: 222.2 47.4% 11.2% */
+  --border: #e3e7ed; /* oklch(0.92 0.03 240) */
+  --input: #e3e7ed; /* oklch(0.92 0.03 240) */
 
-    /* Vibrant violet secondary */
-    --color-secondary: oklch(0.72 0.21 308); /* HSL: 284 58% 58% */
+  --ring: #222c5c; /* oklch(0.25 0.2 282) */
 
-    /* Very pale secondary text */
-    --color-secondary-foreground: oklch(0.98 0.01 240); /* HSL: 210 40% 98% */
-
-    /* Dark muted blue background */
-    --color-muted: oklch(0.18 0.14 228); /* HSL: 217.2 32.6% 17.5% */
-
-    /* Soft grayish blue text */
-    --color-muted-foreground: oklch(0.65 0.05 250); /* HSL: 215 20.2% 65.1% */
-
-    /* Same as muted for accent background */
-    --color-accent: oklch(0.18 0.14 228); /* HSL: 217.2 32.6% 17.5% */
-
-    /* Very pale accent text */
-    --color-accent-foreground: oklch(0.98 0.01 240); /* HSL: 210 40% 98% */
-
-    /* Medium dark red destructive color */
-    --color-destructive: oklch(0.33 0.18 29); /* HSL: 0 62.8% 30.6% */
-
-    /* Very pale destructive text */
-    --color-destructive-foreground: oklch(0.98 0.01 240); /* HSL: 210 40% 98% */
-
-    /* Dark muted border */
-    --color-border: oklch(0.18 0.14 228); /* HSL: 217.2 32.6% 17.5% */
-
-    /* Same dark muted color for inputs */
-    --color-input: oklch(0.18 0.14 228); /* HSL: 217.2 32.6% 17.5% */
-
-    /* Very light ring outline */
-    --color-ring: oklch(0.84 0.07 240); /* HSL: 212.7 26.8% 83.9% */
-
-    /* Chart palette */
-    --color-chart-1: oklch(0.5 0.32 243); /* HSL: 220 70% 50%, bright blue */
-    --color-chart-2: oklch(0.42 0.26 153); /* HSL: 160 60% 45%, teal green */
-    --color-chart-3: oklch(0.63 0.39 79); /* HSL: 30 80% 55%, warm yellow */
-    --color-chart-4: oklch(0.66 0.2 290); /* HSL: 280 65% 60%, soft purple */
-    --color-chart-5: oklch(
-      0.68 0.27 330
-    ); /* HSL: 340 75% 55%, pinkish magenta */
-  }
-}
-@theme inline {
-  /* Soft light gray background */
-  --color-background: oklch(0.9 0.005 0);
-
-  /* Deep navy text */
-  --color-foreground: oklch(0.1 0.1 282);
-
-  /* Pure white card background */
-  --color-card: oklch(1 0 0);
-
-  /* Deep navy card text */
-  --color-card-foreground: oklch(0.25 0.2 282);
-
-  /* Pure white popover surface */
-  --color-popover: oklch(1 0 0);
-
-  /* Deep navy popover text */
-  --color-popover-foreground: oklch(0.25 0.2 282);
-
-  /* Vibrant violet (main brand color) */
-  --color-primary: oklch(0.5653 0.1771 142.52);
-
-  /* Very pale blue-white text on primary */
-  --color-primary-foreground: oklch(0.98 0.01 240);
-
-  /* Bright indigo (secondary accent) */
-  --color-secondary: oklch(0.5653 0.2412 272.75);
-
-  /* Dark muted purple text on secondary */
-  --color-secondary-foreground: oklch(0.3 0.1 270);
-
-  /* Very light muted blue background */
-  --color-muted: oklch(0.95 0.02 240);
-
-  /* Dusty blue-gray text for muted elements */
-  --color-muted-foreground: oklch(0.55 0.08 260);
-
-  /* Soft accent background (same as muted) */
-  --color-accent: oklch(0.95 0.02 240);
-
-  /* Dark muted text for accent areas */
-  --color-accent-foreground: oklch(0.3 0.1 270);
-
-  /* Medium red for errors or destructive actions */
-  --color-destructive: oklch(0.65 0.26 20);
-
-  /* Pale white text on red */
-  --color-destructive-foreground: oklch(0.98 0.01 240);
-
-  /* Pale neutral gray border color */
-  --color-border: oklch(0.92 0.03 240);
-
-  /* Pale gray for inputs */
-  --color-input: oklch(0.92 0.03 240);
-
-  /* Deep navy ring outline */
-  --color-ring: oklch(0.25 0.2 282);
-
-  /* Medium border radius */
-  --radius: 0.5rem;
+  --radius: 0.5rem; /* This is a length, not a color, so it remains unchanged */
 
   /* Chart palette */
-  --color-chart-1: oklch(0.68 0.21 27); /* Warm orange */
-  --color-chart-2: oklch(0.58 0.17 145); /* Teal green */
-  --color-chart-3: oklch(0.45 0.1 230); /* Deep blue */
-  --color-chart-4: oklch(0.75 0.2 85); /* Bright yellow-orange */
-  --color-chart-5: oklch(0.76 0.24 50); /* Peach */
+  --chart-1: #e07e44; /* oklch(0.68 0.21 27) */
+  --chart-2: #6da490; /* oklch(0.58 0.17 145) */
+  --chart-3: #586794; /* oklch(0.45 0.1 230) */
+  --chart-4: #f1be56; /* oklch(0.75 0.2 85) */
+  --chart-5: #e7a774; /* oklch(0.76 0.24 50) */
+}
+
+.dark {
+  /* This targets elements when the .dark class is applied */
+  /* Dark background */
+  --color-background: #08080a; /* oklch(0.1 0.01 270) - Dark bluish-gray */
+  /* Light text */
+  --color-foreground: #e5e7e8; /* oklch(0.9 0.01 270) - Light bluish-gray */
+
+  /* Dark card background */
+  --color-card: #5d5f61; /* oklch(0.15 0.02 270) - Slightly lighter dark bluish-gray */
+  /* Light card text */
+  --color-card-foreground: #d8dbdc; /* oklch(0.85 0.01 270) */
+
+  /* Dark popover surface */
+  --color-popover: #222527; /* oklch(0.15 0.02 270) */
+  /* Light popover text */
+  --color-popover-foreground: #d8dbdc; /* oklch(0.85 0.01 270) */
+
+  /* Vibrant violet (main brand color, potentially slightly adjusted for dark contrast) */
+  --color-primary: #6c07f0;
+  /* Dark text on primary */
+  --primary-foreground: #f9fcff; /* oklch(0.98 0.01 240) */
+
+  /* Bright indigo (secondary accent, adjusted for dark) */
+  --color-secondary: #896fcd; /* oklch(0.65 0.25 272.75) - Slightly brighter indigo */
+  /* Light text on secondary */
+  --color-secondary-foreground: #dbdfe2; /* oklch(0.85 0.05 270) */
+
+  /* Dark muted background */
+  --color-muted: #2e3236; /* oklch(0.2 0.03 270) */
+  /* Lighter muted foreground */
+  --color-muted-foreground: #9c9ea1; /* oklch(0.65 0.05 260) */
+
+  /* Dark accent background */
+  --color-accent: #2e3236; /* oklch(0.2 0.03 270) */
+  /* Lighter accent foreground */
+  --color-accent-foreground: #dbdfe2; /* oklch(0.85 0.05 270) */
+
+  /* Medium red for errors (can remain similar or slightly darker) */
+  --color-destructive: #9c453a; /* oklch(0.55 0.25 20) */
+  /* Pale white text on red (can remain similar) */
+  --color-destructive-foreground: #f2f5f8; /* oklch(0.95 0.01 240) */
+
+  /* Darker border color */
+  --color-border: #464b4f; /* oklch(0.3 0.05 270) */
+  /* Darker input background */
+  --color-input: #464b4f; /* oklch(0.3 0.05 270) */
+
+  /* Lighter ring outline for dark mode */
+  --color-ring: #b3b6b9; /* oklch(0.7 0.08 270) */
+
+  /* Chart palette for dark mode (example adjustments) */
+  --color-chart-1: #ffb37c; /* oklch(0.8 0.15 30) - Brighter orange */
+  --color-chart-2: #84d6bf; /* oklch(0.7 0.12 150) - Brighter teal */
+  --color-chart-3: #8c99c6; /* oklch(0.6 0.08 240) - Lighter blue */
+  --color-chart-4: #ffdf82; /* oklch(0.85 0.15 90) - Lighter yellow-orange */
+  --color-chart-5: #ffc096; /* oklch(0.86 0.18 55) - Lighter peach */
+}
+@theme {
+  --color-background: var(--background);
+
+  /* Deep navy text */
+  --color-foreground: var(--foreground); /* References #000f3e */
+
+  /* Pure white card background */
+  --color-card: var(--card); /* References #ffffff */
+
+  /* Deep navy card text */
+  --color-card-foreground: var(--card-foreground); /* References #222c5c */
+
+  /* Pure white popover surface */
+  --color-popover: var(--popover); /* References #ffffff */
+
+  /* Deep navy popover text */
+  --color-popover-foreground: var(
+    --popover-foreground
+  ); /* References #222c5c */
+
+  /* Vibrant violet (main brand color) */
+  --color-primary: var(--primary); /* References #85539c */
+
+  /* Very pale blue-white text on primary */
+  --color-primary-foreground: var(
+    --primary-foreground
+  ); /* References #f9fcff */
+
+  /* Bright indigo (secondary accent) */
+  --color-secondary: var(--secondary); /* References #7155c1 */
+
+  /* Dark muted purple text on secondary */
+  --color-secondary-foreground: var(
+    --secondary-foreground
+  ); /* References #463f69 */
+
+  /* Very light muted blue background */
+  --color-muted: var(--muted); /* References #f2f5f8 */
+
+  /* Dusty blue-gray text for muted elements */
+  --color-muted-foreground: var(--muted-foreground); /* References #798ca6 */
+
+  /* Soft accent background (same as muted) */
+  --color-accent: var(--accent); /* References #f2f5f8 */
+
+  /* Dark muted text for accent areas */
+  --color-accent-foreground: var(--accent-foreground); /* References #463f69 */
+
+  /* Medium red for errors or destructive actions */
+  --color-destructive: var(--destructive); /* References #bc5a4a */
+
+  /* Pale white text on red */
+  --color-destructive-foreground: var(
+    --destructive-foreground
+  ); /* References #f9fcff */
+
+  /* Pale neutral gray border color */
+  --color-border: var(--border); /* References #e3e7ed */
+
+  /* Pale gray for inputs */
+  --color-input: var(--input); /* References #e3e7ed */
+
+  /* Deep navy ring outline */
+  --color-ring: var(--ring); /* References #222c5c */
+
+  /* Medium border radius */
+  --radius: 0.5rem; /* This is a length, not a color, so it remains unchanged */
+
+  /* Chart palette */
+  --color-chart-1: var(--chart-1); /* References #e07e44 */
+  --color-chart-2: var(--chart-2); /* References #6da490 */
+  --color-chart-3: var(--chart-3); /* References #586794 */
+  --color-chart-4: var(--chart-4); /* References #f1be56 */
+  --color-chart-5: var(--chart-5); /* References #e7a774 */
+}
+.glass-effect {
+  @apply backdrop-blur-md bg-white/10 border border-white/20 rounded-xl shadow-lg dark:bg-black/10;
+  /* You can add more specific styling here if needed that Tailwind doesn't cover directly */
+  /* For example, if you wanted a very specific background alpha not available in Tailwind's defaults: */
+  /* background-color: rgba(255, 255, 255, 0.15); */
+}
+@theme inline {
+  --animate-scroll: scroll var(--animation-duration, 40s)
+    var(--animation-direction, forwards) linear infinite;
+  --animate-spotlight: spotlight 2s ease 0.75s 1 forwards;
+
+  @keyframes scroll {
+    to {
+      transform: translate(calc(-50% - 0.5rem));
+    }
+  }
+
+  @keyframes spotlight {
+    0% {
+      opacity: 0;
+      transform: translate(-72%, -62%) scale(0.5);
+    }
+    100% {
+      opacity: 1;
+      transform: translate(-50%, -40%) scale(1);
+    }
+  }
 }

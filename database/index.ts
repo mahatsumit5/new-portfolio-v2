@@ -1,3 +1,4 @@
+"use server";
 import mongoose from "mongoose";
 const MONGO_URI = process.env.MONGODB_URI;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

@@ -10,6 +10,8 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { IProject } from "@/database/models/project.model";
+import { Spotlight } from "./spotlight";
+import { cn } from "@/lib/utils";
 
 export const ProjectParallax = ({ products }: { products: IProject[] }) => {
   const firstRow = products.slice(0, 5);
@@ -96,25 +98,24 @@ export const ProjectParallax = ({ products }: { products: IProject[] }) => {
 
 export const Header = () => {
   return (
-    <div className="max-w-7xl relative mx-auto py-20 md:py-40 px-4 w-full  left-0 top-0">
-      <h1 className="text-2xl md:text-7xl font-bold text-foreground ">
-        Sumit Mahat <br /> Software Developer
-      </h1>
-      <p className="max-w-5xl text-foreground md:text-xl mt-8 ">
-        Innovative and results-driven Web Developer with a passion for crafting
-        immersive digital experiences. Armed with a Bachelor's degree in
-        Information Technology and hands-on training from a prestigious Coding
-        Bootcamp, I bring a wealth of expertise in both front-end and back-end
-        development. Proficient in a multitude of technologies including React,
-        Node.js, and MongoDB, I thrive in dynamic environments where creativity
-        meets technical precision. With a proven track record of delivering
-        high-quality web applications and a keen eye for detail, I am adept at
-        transforming complex ideas into elegant, user-friendly solutions. My
-        collaborative nature, strong problem-solving skills, and commitment to
-        staying at the forefront of industry trends make me an invaluable asset
-        to any development team. Ready to leverage my skills and experience to
-        drive innovation and exceed expectations as a Web Developer.
-      </p>
+    <div className=" relative w-full flex flex-col items-center">
+      <div className="relative flex h-[40rem] w-full overflow-hidden rounded-md  antialiased md:items-center md:justify-center glass-effect">
+        <Spotlight className="-top-40 left-0 md:-top-20 md:left-60" />
+        <div className="relative z-10 mx-auto w-full max-w-7xl p-4 pt-20 md:pt-0">
+          <h1 className="bg-opacity-50 bg-gradient-to-r from-primary to-secondary bg-clip-text text-center text-4xl font-bold text-transparent md:text-7xl">
+            Sumit Mahat <br /> Software Developer
+          </h1>
+          <p className="mx-auto mt-4 max-w-lg text-center text-base font-normal text-foreground">
+            I&apos;m Sumit Mahat, a results-driven Full-stack Developer with 2+
+            years of experience in building high-quality web applications. My
+            expertise spans responsive UIs with React, TypeScript, and Next.js,
+            and scalable server-side systems using Node.js, GraphQL, and RESTful
+            APIs. I&apos;m proficient with MongoDB and PostgreSQL, and my
+            portfolio demonstrates my ability to deliver comprehensive,
+            user-focused digital solutions.
+          </p>
+        </div>
+      </div>
     </div>
   );
 };
