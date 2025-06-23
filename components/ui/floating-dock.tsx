@@ -177,7 +177,7 @@ function IconContainer({
         style={{ width, height }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
-        className="aspect-square rounded-full bg-primary  flex items-center justify-center relative"
+        className="aspect-square rounded-full bg-primary text-primary-foreground  flex items-center justify-center relative"
       >
         <AnimatePresence>
           {hovered && (

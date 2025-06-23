@@ -24,7 +24,7 @@ const Project =
 export default Project;
 
 // Define the project interface
-export interface IProject extends Document {
+export interface IProject {
   status: string;
   image: string;
   name: string;

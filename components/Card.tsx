@@ -4,9 +4,10 @@ import Image from "next/image";
 import React from "react";
 import { CardBody, CardContainer, CardItem } from "./ui/3d-card";
 import Link from "next/link";
+import { IProject } from "@/database/models/project.model";
 
 export function ThreeDCardDemo({
-  project: { chrome, description, githubUrl, image, name, technologies },
+  project: { chrome, description, githubUrl, image, name, tags },
 }: {
   project: IProject;
 }) {
@@ -58,12 +59,4 @@ export function ThreeDCardDemo({
       </CardBody>
     </CardContainer>
   );
-}
-interface IProject {
-  description: string;
-  technologies: string;
-  name: string;
-  githubUrl: string;
-  image: string;
-  chrome: string;
 }

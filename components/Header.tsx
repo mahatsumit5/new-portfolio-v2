@@ -7,6 +7,16 @@ import instagram from "../public/instagram.svg";
 import linkedin from "../public/linkedin.svg";
 import CustomText from "./ui/CustomText";
 import TopNavigation from "./ui/TopNavigation";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { Button } from "@/components/ui/button";
+import { Moon, Sun } from "lucide-react";
 const Header = () => {
   const { setTheme, theme } = useTheme();
 
@@ -42,18 +52,26 @@ const Header = () => {
           src={linkedin}
           link="https://www.linkedin.com/in/sumit-mahat-9421381a3/"
         />
-        <button
-          onClick={() => {
-            if (theme === "light") {
-              setTheme("dark");
-            } else {
-              setTheme("light");
-            }
-          }}
-          className="bg-gradient-to-r from-primary to-secondary hover:scale-110 transition-all rounded-full px-3 py-1 shadow-lg "
-        >
-          {theme}
-        </button>
+        <DropdownMenu>
+          <DropdownMenuTrigger asChild>
+            <Button variant="outline" size="icon">
+              <Sun className="h-[1.2rem] w-[1.2rem] scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
+              <Moon className="absolute h-[1.2rem] w-[1.2rem] scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
+              <span className="sr-only">Toggle theme</span>
+            </Button>
+          </DropdownMenuTrigger>
+          <DropdownMenuContent align="end">
+            <DropdownMenuItem onClick={() => setTheme("light")}>
+              Light
+            </DropdownMenuItem>
+            <DropdownMenuItem onClick={() => setTheme("dark")}>
+              Dark
+            </DropdownMenuItem>
+            <DropdownMenuItem onClick={() => setTheme("system")}>
+              System
+            </DropdownMenuItem>
+          </DropdownMenuContent>
+        </DropdownMenu>
       </div>
     </header>
   );
