@@ -11,12 +11,15 @@ import { Timeline } from "@/components/ui/timeline";
 import { ThreeDMarquee } from "@/components/ui/3d-marquee";
 import { getActiveSkills } from "@/database/actions/skills.action";
 import { ISkills } from "@/database/models/skills.model";
-import { getUser } from "@/database/actions/user.actions";
+import { auth0 } from "@/lib/auth0";
 
 export default async function Home() {
+  const session = await auth0.getSession();
+  auth0.startInteractiveLogin({});
+  console.log(session);
   const data: IProject[] = await getActiveProjects();
   const skills: ISkills[] = await getActiveSkills();
-  await getUser("mahatsumit5@gmail.com");
+
   return (
     <div className=" h-full bg-background flex flex-col  items-center justify-center gap-5 ">
       <Header />
