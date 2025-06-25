@@ -11,7 +11,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { IProject } from "@/database/models/project.model";
 import { Spotlight } from "./spotlight";
-import { cn } from "@/lib/utils";
 
 export const ProjectParallax = ({ products }: { products: IProject[] }) => {
   const firstRow = products.slice(0, 5);

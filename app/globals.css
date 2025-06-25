@@ -2,7 +2,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 :root {
   /* oklch(0.9 0.005 0) */ /* oklch(0.1 0.1 282) */
-  --white: #ffffff; /* oklch(1 0 0) */
+  --white: #ffffffdc; /* oklch(1 0 0) */
   --card: oklch(1 0 0); /* oklch(1 0 0) */
   --card-foreground: oklch(0.129 0.042 264.695); /* oklch(0.25 0.2 282) */
 
@@ -37,7 +37,7 @@
   --chart-3: oklch(0.398 0.07 227.392); /* oklch(0.45 0.1 230) */
   --chart-4: oklch(0.828 0.189 84.429); /* oklch(0.75 0.2 85) */
   --chart-5: oklch(0.769 0.188 70.08); /* oklch(0.76 0.24 50) */
-  --background: oklch(1 0 0);
+  --background: oklch(100% 0.00011 271.152);
   --foreground: oklch(0.129 0.042 264.695);
   --sidebar: oklch(0.984 0.003 247.858);
   --sidebar-foreground: oklch(0.129 0.042 264.695);

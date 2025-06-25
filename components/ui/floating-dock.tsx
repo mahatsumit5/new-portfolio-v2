@@ -185,7 +185,7 @@ function IconContainer({
               initial={{ opacity: 0, y: 10, x: "-50%" }}
               animate={{ opacity: 1, y: 0, x: "-50%" }}
               exit={{ opacity: 0, y: 2, x: "-50%" }}
-              className="px-2 py-0.5 whitespace-pre rounded-md border   absolute left-1/2 -translate-x-1/2 top-20 w-fit text-md"
+              className="px-2 py-0.5 whitespace-pre rounded-md border bg-accent font-semibold text-accent-foreground  absolute left-1/2 -translate-x-1/2 top-20 w-fit text-md"
             >
               {title}
             </motion.div>

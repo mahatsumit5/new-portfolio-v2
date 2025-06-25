@@ -3,7 +3,6 @@ import { auth0 } from "@/lib/auth0";
 export default async function page() {
   // Fetch the user session
   const session = await auth0.getSession();
-  console.log(session);
   // If no session, show sign-up and login buttons
   if (!session) {
     return (
