@@ -11,7 +11,7 @@ import { getActiveSkills } from "@/database/actions/skills.action";
 import { ISkills } from "@/database/models/skills.model";
 import { auth0 } from "@/lib/auth0";
 import { SkillParrallax } from "@/components/ui/skill-parrallax";
-import { createExtra, getExtra } from "@/database/actions/extra.action";
+import { getExtra } from "@/database/actions/extra.action";
 import { IExtra } from "@/database/models/extra.model";
 
 export default async function Home() {

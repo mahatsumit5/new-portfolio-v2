@@ -100,15 +100,20 @@ export const SkillParrallax = ({
 export const Header = ({ extra }: { extra: IExtra }) => {
   return (
     <div className=" relative w-full flex flex-col items-center">
-      <div className="relative flex h-[40rem] w-full overflow-hidden rounded-md  antialiased md:items-center md:justify-center glass-effect">
+      <div className="relative flex h-[40rem] flex-col w-full overflow-hidden rounded-md  antialiased md:items-center md:justify-center glass-effect">
         <Spotlight className="-top-40 left-0 md:-top-20 md:left-60" />
         <div className="relative z-10 mx-auto w-full max-w-7xl p-4 pt-20 md:pt-0">
-          <h1 className="bg-opacity-50 bg-gradient-to-r from-primary to-secondary bg-clip-text text-center text-4xl font-bold text-transparent md:text-7xl">
-            Sumit Mahat <br /> Software Developer
+          <h1 className=" text-center text-xl font-bold ">
+            Hey, I&apos;m SUMIT MAHAT.👋
           </h1>
-          <p className="mx-auto mt-4 max-w-lg text-center text-base font-normal text-foreground">
-            {extra?.aboutMe}
-          </p>
+        </div>
+        <div>Image</div>
+        <div className="w-1/2 p-2 bg-white border rounded-full shadow-xl z-10">
+          <input
+            type="text"
+            className="w-full"
+            placeholder="Ask me anything...."
+          />
         </div>
       </div>
     </div>
@@ -133,18 +138,14 @@ export const SkillCard = ({
       key={skill._id}
       className="group/product h-40 w-44 relative flex-shrink-0"
     >
-      <Link
-        href={skill.title}
-        className="block group-hover/product:shadow-2xl "
-      >
-        <Image
-          src={skill.image}
-          height="600"
-          width="600"
-          className="object-cover object-left-top absolute h-full w-full inset-0"
-          alt={skill.title}
-        />
-      </Link>
+      <Image
+        src={skill.image}
+        height="600"
+        width="600"
+        className="object-cover object-left-top absolute h-full w-full inset-0"
+        alt={skill.title}
+      />
+
       <h2 className="absolute bottom-4 left-4 opacity-0 group-hover/product:opacity-100 bg-accent text-accent-foreground px-2 py-1 rounded-md  font-semibold transition-opacity duration-300">
         {skill.title}
       </h2>

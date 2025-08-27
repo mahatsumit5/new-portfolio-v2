@@ -2,14 +2,14 @@
 @custom-variant dark (&:where(.dark, .dark *));
 :root {
   /* oklch(0.9 0.005 0) */ /* oklch(0.1 0.1 282) */
-  --white: #ffffffdc; /* oklch(1 0 0) */
+  --white: #f9fafb; /* oklch(1 0 0) */
   --card: oklch(1 0 0); /* oklch(1 0 0) */
   --card-foreground: oklch(0.129 0.042 264.695); /* oklch(0.25 0.2 282) */
 
   --popover: oklch(1 0 0); /* oklch(1 0 0) */
   --popover-foreground: oklch(0.129 0.042 264.695); /* oklch(0.25 0.2 282) */
 
-  --primary: #2b2ee0; /* oklch(0.5653 0.1771 142.52) */
+  --primary: #111827; /* oklch(0.5653 0.1771 142.52) */
   --primary-foreground: oklch(0.984 0.003 247.858); /* oklch(0.98 0.01 240) */
 
   --secondary: #c2099a; /* oklch(0.5653 0.2412 272.75) */
@@ -18,7 +18,7 @@
   --muted: oklch(0.968 0.007 247.896); /* oklch(0.95 0.02 240) */
   --muted-foreground: oklch(0.554 0.046 257.417); /* oklch(0.55 0.08 260) */
 
-  --accent: oklch(0.968 0.007 247.896); /* oklch(0.95 0.02 240) */
+  --accent: #3b82f6; /* oklch(0.95 0.02 240) */
   --accent-foreground: oklch(0.208 0.042 265.755); /* oklch(0.3 0.1 270) */
 
   --destructive: oklch(0.577 0.245 27.325); /* oklch(0.65 0.26 20) */
@@ -37,7 +37,7 @@
   --chart-3: oklch(0.398 0.07 227.392); /* oklch(0.45 0.1 230) */
   --chart-4: oklch(0.828 0.189 84.429); /* oklch(0.75 0.2 85) */
   --chart-5: oklch(0.769 0.188 70.08); /* oklch(0.76 0.24 50) */
-  --background: oklch(100% 0.00011 271.152);
+  --background: oklch(96.856% 0.01029 174.883 / 0.753);
   --foreground: oklch(0.129 0.042 264.695);
   --sidebar: oklch(0.984 0.003 247.858);
   --sidebar-foreground: oklch(0.129 0.042 264.695);
@@ -212,7 +212,7 @@
   --color-chart-5: var(--chart-5); /* References #e7a774 */
 }
 .glass-effect {
-  @apply backdrop-blur-md bg-white/10 border border-white/20 rounded-xl shadow-lg dark:bg-black/10;
+  @apply backdrop-blur-md bg-white/50 border border-white/20 rounded-xl shadow-lg dark:bg-black/20;
   /* You can add more specific styling here if needed that Tailwind doesn't cover directly */
   /* For example, if you wanted a very specific background alpha not available in Tailwind's defaults: */
   /* background-color: rgba(255, 255, 255, 0.15); */

@@ -2,7 +2,7 @@
 import React from "react";
 import ReuseableIcons from "./ui/ReuseableIcons";
 import { useTheme } from "next-themes";
-import github from "../public/github.svg";
+import github from "../public/github.png";
 import instagram from "../public/instagram.svg";
 import linkedin from "../public/linkedin.svg";
 import CustomText from "./ui/CustomText";
@@ -21,8 +21,9 @@ const Header = () => {
   return (
     <header className="flex justify-between w-full border-b bo p-4  sticky top-0  z-50 dark:border-0">
       <div>
-        <div className="hidden md:block">
-          <CustomText text="MAHATSUMIT.COM" size="text-2xl p-" />
+        <div className="hidden md:flex border rounded-full px-4 py-1 shadow-lg glass-effect justify-center items-center gap-2 ">
+          <span className="bg-green-700 rounded-full p-1 h-1 w-1 animate-pulse"></span>
+          <p className="font-semibold">Looking for a talent?</p>
         </div>
         <div className="block md:hidden">
           <TopNavigation />
@@ -33,7 +34,7 @@ const Header = () => {
           alt="github"
           height={25}
           width={25}
-          src={github}
+          src={github.src}
           link="https://github.com/mahatsumit5"
         />
         <ReuseableIcons
